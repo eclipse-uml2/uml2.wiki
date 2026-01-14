@@ -17,8 +17,7 @@ Although MDT/UML2 provides the metamodel, it does not provide UML modelling tool
 - [4 Articles](#articles)
 - [5 OMG standards and related work](#omg-standards-and-related-work)
 - [6 Related Links](#related-links)
-- [7 For Developers](#for-developers)
-- [8 Build Related Links](#build-related-links)
+- [7 Build Related Links](#build-related-links)
 
 ## Frequently Asked Questions
 
