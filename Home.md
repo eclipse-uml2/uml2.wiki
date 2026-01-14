@@ -28,7 +28,7 @@ For creating models with a visual editor see: [Papyrus User Guide](https://wiki.
 
 ## General Information
 
-- [New and Noteworthy](https://wiki.eclipse.org/MDT/UML2/New_and_Noteworthy/5.5.0) features in the 5.5.0 release
+- [New and Noteworthy](New-and-Noteworthy-features-in-the-5.5.0-release) features in the 5.5.0 release
 - [New and Noteworthy](https://wiki.eclipse.org/MDT/UML2/New_and_Noteworthy/Photon) features in the 5.4.0 release
 - [New and Noteworthy](https://wiki.eclipse.org/MDT/UML2/New_and_Noteworthy/Oxygen) features in the 5.3.0 release
 - [New and Noteworthy](https://wiki.eclipse.org/MDT/UML2/New_and_Noteworthy/Neon) features in the 5.2.0 release
