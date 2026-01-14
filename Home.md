@@ -59,10 +59,6 @@ For creating models with a visual editor see: [Papyrus User Guide](https://wiki.
 - XMI interchange work: http://www.omgwiki.org/model-interchange/doku.php?id=start
 - XMI validator: http://syseng.nist.gov/se-interop/sysml/validator
 
-## Javadoc
-
-- [Javadoc](http://www.eclipse.org/modeling/mdt/javadoc/)
-
 ## Related Links
 
 - [UML™ Resource Page](http://www.omg.org/uml) - The OMG's page of UML™ resources.
@@ -72,12 +68,6 @@ For creating models with a visual editor see: [Papyrus User Guide](https://wiki.
 - [UML2 Project Dashboard](http://www.eclipse.org/projects/dashboard/dashboard_detail.php?project=tools.uml2) - Provides a sense of how well the project is functioning.
 
 - [Modeling Project](http://www.eclipse.org/modeling) [Category](http://wiki.eclipse.org/index.php/Category:Modeling) [Wiki](https://wiki.eclipse.org/Modeling_Project)
-
-## For Developers
-
-The UML2 component uses a custom code formatting profile. If you are contributing patches or anther code vehicles to UML2, please ensure that it is formatted using this profile:
-
-- [UML2 Code Formatter profile](http://dev.eclipse.org/viewcvs/viewvc.cgi/org.eclipse.mdt/org.eclipse.uml2.releng/UML2CodeFormatter.xml?view=co&root=Modeling_Project)
 
 ## Build Related Links
 
