@@ -11,19 +11,14 @@ Although MDT/UML2 provides the metamodel, it does not provide UML modelling tool
 
 ## Contents
 
-- [1 Frequently Asked Questions](https://wiki.eclipse.org/MDT/UML2/#Frequently_Asked_Questions)
-- [2 Plans](https://wiki.eclipse.org/MDT/UML2/#Plans)
-  - [2.1 Archive](https://wiki.eclipse.org/MDT/UML2/#Archive)
-- [3 General Information](https://wiki.eclipse.org/MDT/UML2/#General_Information)
-- [4 Guides](https://wiki.eclipse.org/MDT/UML2/#Guides)
-- [5 Articles](https://wiki.eclipse.org/MDT/UML2/#Articles)
-- [6 Tutorials](https://wiki.eclipse.org/MDT/UML2/#Tutorials)
-- [7 Presentations](https://wiki.eclipse.org/MDT/UML2/#Presentations)
-- [8 OMG standards and related work](https://wiki.eclipse.org/MDT/UML2/#OMG_standards_and_related_work)
-- [9 Javadoc](https://wiki.eclipse.org/MDT/UML2/#Javadoc)
-- [10 Related Links](https://wiki.eclipse.org/MDT/UML2/#Related_Links)
-- [11 For Developers](https://wiki.eclipse.org/MDT/UML2/#For_Developers)
-- [12 Build Related Links](https://wiki.eclipse.org/MDT/UML2/#Build_Related_Links)
+- [1 Frequently Asked Questions](#frequently-asked-questions)
+- [2 General Information](#general-information)
+- [3 Guides](#guides)
+- [4 Articles](#articles)
+- [5 OMG standards and related work](#omg-standards-and-related-work)
+- [6 Related Links](#related-links)
+- [7 For Developers](#for-developers)
+- [8 Build Related Links](#build-related-links)
 
 ## Frequently Asked Questions
 
